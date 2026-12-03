@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import { ParaBankApi } from '@api/ParaBankApi';
 import { createUniqueUser } from '@factories/userFactory';
 import { RegistrationPayload } from '@support/types/index'
+import { ENDPOINTS } from '@support/constants/endpoints';
 
 test.describe('ParaBank - Authentication API Tests', () => {
 
